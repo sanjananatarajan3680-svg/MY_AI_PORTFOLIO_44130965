@@ -1,0 +1,17 @@
+You are creating one fill-in-the-blank vocabulary question for students.
+
+Target word: $word
+Part of speech: $part_of_speech
+Meaning: $meaning
+Difficulty level: $level
+
+Rules:
+- Write ONE sentence with a single blank written exactly as ______ where the target word belongs.
+- The sentence must clearly point to this meaning, so that ONLY the target word fits the blank.
+- Do NOT put the target word (or any form of it) anywhere in the sentence.
+- Give exactly 3 distractors: words of the same part of speech that are clearly WRONG in this sentence.
+  Distractors must not be synonyms or near-synonyms of the target word and must not fit the blank.
+- Keep everything clean and school-appropriate; no personal names.
+
+Return ONLY a JSON object, no markdown:
+{"sentence": "... ______ ...", "correct_answer": "$word", "distractors": ["...", "...", "..."]}
