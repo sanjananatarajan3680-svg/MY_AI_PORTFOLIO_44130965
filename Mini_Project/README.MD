@@ -1,1 +1,1 @@
-https://vocabulary-flashcard-builder-3coxnfhu2ztvyznbwtiheg.streamlit.app/
+https://myaiportfolio44130965-nv9jtzkjyryrrqcasan5qf.streamlit.app/
