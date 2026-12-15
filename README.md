@@ -20,6 +20,6 @@
 
 ### 3. [AI for Productivity](https://github.com/sanjananatarajan3680-svg/MY_AI_PORTFOLIO_44130965/tree/main/3-productivity)
 
-### 4. [Individual AI Mini-Project – Vocabulary Flashcard Builder](https://github.com/sanjananatarajan3680-svg/MY_AI_PORTFOLIO_44130965/tree/main/Mini%20Project/Vocabulary-Flashcard-Builder)
+### 4. [Individual AI Mini-Project – Vocabulary Flashcard Builder](https://github.com/sanjananatarajan3680-svg/MY_AI_PORTFOLIO_44130965/tree/main/Mini_Project/Vocabulary_Flashcard_builder)
 
 ### 5. [Learning Reflection](https://github.com/sanjananatarajan3680-svg/MY_AI_PORTFOLIO_44130965/blob/main/5-reflection.md)
